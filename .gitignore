@@ -352,3 +352,12 @@ tests/specs/osato_lms_*
 !reports/
 !reports/.gitkeep
 queue/inbox/relay/
+# cmd_981 A: obsidianmd/obsidian-skills @b110b2f8 の3スキルのみ版固定で取り込み(PROVENANCE参照)
+!.claude/skills/obsidian-markdown/
+!.claude/skills/obsidian-markdown/**
+!.claude/skills/obsidian-bases/
+!.claude/skills/obsidian-bases/**
+!.claude/skills/json-canvas/
+!.claude/skills/json-canvas/**
+!.claude/skills/LICENSE.obsidian-skills
+!.claude/skills/PROVENANCE.obsidian-skills.md
